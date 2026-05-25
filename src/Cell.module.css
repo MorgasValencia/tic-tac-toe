@@ -1,0 +1,36 @@
+.cell {
+  aspect-ratio: 1;
+  width: 100%;
+  border-radius: 16px;
+  font-size: clamp(2rem, 8vw, 5rem);
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1a1a1a;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4),
+    0 2px 4px rgba(255, 255, 255, 0.1) inset;
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: none;
+}
+
+.cell.o {
+  color: #1a1a1a;
+}
+
+.cell.winning {
+  border: 3px solid gold;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.cell.filled {
+  cursor: default;
+}
+
+.cell:hover:not(.filled) {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5),
+    0 2px 4px rgba(255, 255, 255, 0.15) inset;
+  filter: brightness(1.1);
+}
